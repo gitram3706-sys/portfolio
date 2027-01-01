@@ -534,39 +534,6 @@
       .farm-visuals .project-preview { margin: 0; display: flex; flex-direction: column; }
       .farm-visuals .project-preview a { flex: 1; }
       .farm-visuals .project-preview img { height: 100%; aspect-ratio: auto; min-height: 280px; }
-      .farm-sides {
-        display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
-        margin: clamp(24px, 4vw, 36px) clamp(24px, 5vw, 50px) 0;
-      }
-      .farm-side {
-        background: var(--panel); border: 1px solid color-mix(in srgb, var(--farm) 30%, transparent);
-        border-radius: var(--radius); padding: 26px;
-        display: flex; flex-direction: column; gap: 11px;
-      }
-      .farm-side .sic {
-        width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center;
-        background: color-mix(in srgb, var(--farm) 16%, transparent); color: var(--farm);
-      }
-      .farm-side .sic svg { width: 26px; height: 26px; }
-      .farm-side h4 { font-size: 1.32rem; font-weight: 800; text-transform: none; letter-spacing: -0.01em; color: var(--ink); margin: 0; }
-      .farm-side p { color: var(--muted); font-size: 0.99rem; }
-      .farm-side ul { list-style: none; margin: 2px 0 4px; padding: 0; display: grid; gap: 9px; }
-      .farm-side li { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; color: var(--ink-2); font-size: 0.96rem; }
-      .farm-side li svg { width: 17px; height: 17px; flex: none; margin-top: 4px; color: var(--farm); }
-      .farm-side .url {
-        font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); overflow-wrap: anywhere;
-        background: color-mix(in srgb, var(--farm) 9%, transparent); border-radius: 10px; padding: 9px 12px;
-      }
-      .farm-side .side-link {
-        margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-        min-height: 50px; padding: 12px 20px; border-radius: 13px; text-decoration: none;
-        background: #1d7a3a; color: #ffffff; font-weight: 800;
-        transition: transform 0.15s ease, background 0.15s ease;
-      }
-      .farm-side.farmer-side .side-link { background: var(--farm-deep); }
-      :root[data-theme="light"] .farm-side.farmer-side .side-link { background: #14532d; color: #ffffff; }
-      .farm-side .side-link:hover { transform: translateY(-2px); }
-      .farm-side .side-link svg { width: 17px; height: 17px; }
       .farm-backend {
         margin: clamp(24px, 4vw, 36px) clamp(24px, 5vw, 50px) 0;
         background: linear-gradient(150deg, #14532d, #0f3d22);
@@ -588,7 +555,7 @@
       }
       .farm-chips li svg { width: 15px; height: 15px; color: #9fe8ae; }
       @media (max-width: 760px) {
-        .farm-visuals, .farm-sides { grid-template-columns: 1fr; }
+        .farm-visuals { grid-template-columns: 1fr; }
         .farm-visuals .harvest img, .farm-visuals .project-preview img { min-height: 230px; }
         .farm-cta { flex-basis: 100%; }
       }
@@ -1077,41 +1044,6 @@
                 </a>
                 <figcaption>Customer website — fresh produce with Tamil names and prices. Click to open the live shop.</figcaption>
               </figure>
-            </div>
-
-            <div class="farm-sides">
-              <div class="farm-side">
-                <span class="sic" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                </span>
-                <h4>For Customers</h4>
-                <p>Shop fresh farm produce directly from farmers and follow your order from placement to delivery.</p>
-                <ul>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Browse products with live stock, search and category filters</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Basket and checkout — place orders from any phone</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Track order status — Placed to Delivered</li>
-                </ul>
-                <p class="url">gitram3706-sys.github.io/farm2house/customer/</p>
-                <a class="side-link" href="https://gitram3706-sys.github.io/farm2house/customer/" target="_blank" rel="noopener noreferrer">Open Customer Site
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-                </a>
-              </div>
-              <div class="farm-side farmer-side">
-                <span class="sic" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-7"/><path d="M12 15C12 11 9 8 4.5 8 4.5 12.5 7.5 15 12 15Z"/><path d="M12 11c0-4 3-7 7.5-7 0 4.5-3 7-7.5 7Z"/></svg>
-                </span>
-                <h4>For Farmers</h4>
-                <p>List your produce, receive customer orders in real time, and keep an eye on stock and earnings.</p>
-                <ul>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Add products and manage stock with low-stock alerts</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Incoming orders from the customer site, across devices</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Date-wise orders, earnings &amp; stock reports</li>
-                </ul>
-                <p class="url">gitram3706-sys.github.io/farm2house/farmer/</p>
-                <a class="side-link" href="https://gitram3706-sys.github.io/farm2house/farmer/" target="_blank" rel="noopener noreferrer">Open Farmer Site
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-                </a>
-              </div>
             </div>
 
             <div class="farm-backend">
